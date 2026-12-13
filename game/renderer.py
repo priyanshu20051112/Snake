@@ -1,6 +1,6 @@
 import pygame as game
 class Renderer:
-    def __init__(self,HEIGHT,WIDTH,CELL_SIZE):
+    def __init__(self,HEIGHT,WIDTH,CELL_SIZE,fps=10):
         game.init()
         self.BLACK = (18, 18, 18)
         self.WHITE = (255, 255, 255)
@@ -9,7 +9,7 @@ class Renderer:
         self.HEIGHT = HEIGHT
         self.WIDTH = WIDTH
         self.CELL_SIZE = CELL_SIZE
-        self.FPS = 10
+        self.FPS = fps
         self.screen = game.display.set_mode((self.WIDTH, self.HEIGHT))
         game.display.set_caption("Snake Game")
         self.clock = game.time.Clock()
